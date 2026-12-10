@@ -1,0 +1,186 @@
+/* 复制project1-detail.css的全部内容 */
+/* Project Detail Styles */
+.project-detail {
+    padding-top: 30px;
+    background-color: #000;
+    color: #fff;
+}
+
+/* Back Button */
+.back-section {
+    padding: 20px 0;
+}
+
+.back-link {
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    transition: opacity 0.3s ease;
+}
+
+.back-link:hover {
+    color: #fff;
+    opacity: 0.7;
+}
+
+.back-link i {
+    margin-right: 8px;
+}
+
+/* Title Section */
+.title-section {
+    padding: 60px 0;
+}
+
+.title-section h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.project-info {
+    font-family: 'Montserrat', sans-serif;
+    color: #888;
+    font-size: 1.1rem;
+}
+
+.project-info .divider {
+    margin: 0 15px;
+    color: #444;
+}
+
+/* Main Image */
+.main-image-section {
+    margin-bottom: 80px;
+}
+
+.main-image-section img {
+    width: 60%;
+    height: auto;
+    margin-left: 20%;
+}
+
+/* Description Section */
+.description-section {
+    padding: 60px 0;
+}
+
+.description-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.description-section .lead {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.4rem;
+    line-height: 1.8;
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+.project-details p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #ccc;
+}
+
+.project-details h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin: 40px 0 20px;
+}
+
+.technical-details {
+    background: #111;
+    padding: 30px;
+    margin: 40px 0;
+    border-radius: 4px;
+}
+
+.technical-details ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.technical-details li {
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+/* Additional Images */
+.additional-images {
+    padding: 60px 0;
+}
+
+.additional-images img {
+    margin-bottom: 15px;
+}
+
+.image-caption {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    color: #888;
+    text-align: center;
+}
+
+/* Next Project Section */
+.next-project {
+    padding: 80px 0;
+    border-top: 1px solid #222;
+}
+
+.next-project h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.next-project-link {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: #fff;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.next-project-link:hover {
+    color: #fff;
+    opacity: 0.7;
+}
+
+.next-project-link i {
+    margin-left: 10px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .title-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .description-section h2 {
+        font-size: 2rem;
+    }
+    
+    .description-section .lead {
+        font-size: 1.2rem;
+    }
+    
+    .project-details p {
+        font-size: 1rem;
+    }
+    
+    .next-project-link {
+        font-size: 1.5rem;
+    }
+} 

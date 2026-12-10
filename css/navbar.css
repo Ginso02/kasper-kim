@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.logo {
+    width: 40px;
+    padding: 50px;
+    margin-right: 10%;
+    color: white;
+}
+
+.nav {
+    margin-right: 5%;
+}
+
+.nav-item {
+    padding: 5px;
+}
+
+.nav-link {
+    --bs-nav-link-color: white;
+    --bs-nav-link-hover-color: gray;
+    --bs-nav-pills-link-active-bg: white;
+    --bs-nav-pills-link-active-color: black;
+}

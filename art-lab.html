@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="#141414" name="theme-color"/>
+  <title>
+   Art Lab &mdash; Kasper Kim
+  </title>
+  <link href="./css/exhibition.css" rel="stylesheet"/>
+  <link href="./css/lab.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="sr-only" href="#main">
+   Skip to content
+  </a>
+  <header class="site-header is-dark">
+   <a class="brand" href="./index.html">
+    Kasper
+    <span>
+     Kim.
+    </span>
+   </a>
+   <button aria-controls="site-nav" aria-expanded="false" class="menu-toggle" type="button">
+    Menu +
+   </button>
+   <nav aria-label="Main navigation" class="site-nav" id="site-nav">
+    <a href="./index.html">
+     Index
+    </a>
+    <a href="./project.html">
+     Works
+    </a>
+    <a aria-current="page" href="./art-lab.html">
+     Art Lab
+    </a>
+    <a href="./about.html">
+     About
+    </a>
+    <a href="./news.html">
+     Journal
+    </a>
+    <a href="./contact.html">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <main class="page-shell" id="main">
+   <div class="page-intro">
+    <div>
+     <span class="eyebrow">
+      02 / An open experiment
+     </span>
+     <h1 class="page-title">
+      Art
+      <br/>
+      Lab.
+     </h1>
+    </div>
+    <p class="page-deck">
+     A field of lines responding to your hand. Change the rules, move across the surface and make a composition of your own.
+    </p>
+   </div>
+   <div class="lab-layout">
+    <section aria-label="Interactive artwork" class="lab-work">
+     <canvas aria-label="Generated abstract artwork" height="900" id="art-canvas" width="1200">
+     </canvas>
+     <p class="mono lab-tip">
+      Move or touch the canvas to bend the field
+     </p>
+    </section>
+    <aside aria-label="Artwork controls" class="lab-controls">
+     <div class="lab-control-heading">
+      <span class="eyebrow">
+       Compose / 01
+      </span>
+      <label class="seed-field" for="seed-input">
+       Seed
+       <input id="seed-input" inputmode="numeric" max="9999" min="1" type="number" value="1"/>
+      </label>
+     </div>
+     <label for="density">
+      Density
+      <output id="density-value">
+       42
+      </output>
+     </label>
+     <input id="density" max="90" min="12" type="range" value="42"/>
+     <label for="motion">
+      Distortion
+      <output id="motion-value">
+       36
+      </output>
+     </label>
+     <input id="motion" max="100" min="0" type="range" value="36"/>
+     <label for="weight">
+      Line weight
+      <output id="weight-value">
+       2
+      </output>
+     </label>
+     <input id="weight" max="8" min="1" type="range" value="2"/>
+     <div class="lab-actions">
+      <button id="regenerate" type="button">
+       New variation
+       <span aria-hidden="true">
+        &orarr;
+       </span>
+      </button>
+      <button id="reset" type="button">
+       Reset
+      </button>
+      <button id="download" type="button">
+       Export PNG
+       <span aria-hidden="true">
+        &nearrow;
+       </span>
+      </button>
+     </div>
+     <p class="lab-note">
+      Each image is generated locally in your browser. Export saves a 1200 &times; 900 PNG.
+     </p>
+    </aside>
+   </div>
+  </main>
+  <footer class="site-footer">
+   <div>
+    <span class="eyebrow">
+     The experiment continues
+    </span>
+    <h2 class="footer-heading">
+     Keep
+     <br/>
+     looking.
+    </h2>
+   </div>
+   <div class="footer-links">
+    <a href="./project.html">
+     Explore works
+    </a>
+    <a href="./about.html">
+     About Kasper
+    </a>
+    <a href="./contact.html">
+     Contact
+    </a>
+   </div>
+   <div class="footer-bottom">
+    <span>
+     &copy; 2024 Kasper Kim
+    </span>
+    <a href="#main">
+     Back to top &uarr;
+    </a>
+   </div>
+  </footer>
+  <script defer="" src="./js/common.js">
+  </script>
+  <script defer="" src="./js/lab.js">
+  </script>
+ </body>
+</html>
+
